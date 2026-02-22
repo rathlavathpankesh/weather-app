@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Weather App</title>
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="weather-card">
+
+    <!-- Search -->
+    <div class="search-box">
+      <input type="text" id="cityInput" placeholder="Search city">
+      <img src="images/search1.png" onclick="getWeather()">
+    </div>
+
+    <!-- Weather Image -->
+    <img src="images/sun.png" class="weather-icon" id="weatherIcon">
+
+    <!-- Temperature & City -->
+    <h1 id="temp">23°C</h1>
+    <h2 id="city">City</h2>
+
+    <!-- Details -->
+    <div class="details">
+
+      <!-- Humidity -->
+      <div class="col">
+        <i class="fa-solid fa-droplet"></i>
+        <div>
+          <p id="humidity">52%</p>
+          <span>Humidity</span>
+        </div>
+      </div>
+
+      <!-- Wind -->
+      <div class="col">
+        <i class="fa-solid fa-wind"></i>
+        <div>
+          <p id="wind">17 km/h</p>
+          <span>Wind Speed</span>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
